@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+
+    <!-- 版本資訊 meta -->
+    <meta name="app-env" content="<%= process.env.VUE_APP_BUILD_ENV %>">
+    <meta name="app-version" content="<%= process.env.VUE_APP_BUILD_VERSION %>">
+    <meta name="app-git-hash" content="<%= process.env.VUE_APP_GIT_HASH %>">
+    <meta name="app-next-release"  content="<%= process.env.VUE_APP_NEXT_RELEASE_DATE || '' %>">
+    
+    <link rel="icon" href="<%= BASE_URL %>favicon.ico" />
+    <title>元大商業銀行</title>
+    <script src="./e2ee.js"></script>
+    <script src="./hitrust.bundle.js"></script>
+    <!-- built files will be auto injected -->
+    <script src="./AstarAPI.min.js"></script>
+    <script src="./AstarWebUI_Define.js"></script>
+    <script src="./AstarWebUI-7.3.24.606.min.js"></script>
+  </head>
+  <body>
+    <noscript>
+      <strong
+        >We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work
+        properly without JavaScript enabled. Please enable it to
+        continue.</strong
+      >
+    </noscript>
+    <div id="app"></div>
+  </body>
+</html>
